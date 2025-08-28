@@ -1,0 +1,10 @@
+# WebSocket代理桥接服务依赖包
+
+# 核心依赖
+mitmproxy>=10.0.0          # WebSocket拦截和代理功能
+aiohttp>=3.8.0             # HTTP API服务器
+
+# 可选依赖（用于测试）
+websockets>=11.0.0         # WebSocket客户端测试工具
+
+# Python版本要求: >= 3.7
